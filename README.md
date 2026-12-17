@@ -28,7 +28,7 @@ run = client.actor("rel8ble/vinted-search-scraper").call(run_input={
     "countries": ["fr"],
     "maxItems": 20,
 })
-for item in client.dataset(run["defaultDatasetId"]).iterate_items():
+for item in client.dataset(run.default_dataset_id).iterate_items():
     print(item["price"], item["currency"], item["brand"], item["size"], item["conditionCode"], item["url"])
 ```
 

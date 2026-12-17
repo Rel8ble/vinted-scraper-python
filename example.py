@@ -34,7 +34,7 @@ def main() -> None:
 
     by_site = defaultdict(list)
     seen = set()
-    for item in client.dataset(run["defaultDatasetId"]).iterate_items():
+    for item in client.dataset(run.default_dataset_id).iterate_items():
         if item["id"] in seen or item.get("price") is None:
             continue  # EU sites share stock, so drop repeats
         seen.add(item["id"])
