@@ -2,7 +2,7 @@
 
 Python examples for getting Vinted search results (title, brand, size, condition, price, buyer-protection total, photos, seller id) as JSON or CSV, using the [Vinted Search Scraper](https://apify.com/rel8ble/vinted-search-scraper) actor on Apify. Works on vinted.fr, .de, .co.uk, .com, .it, .es, .nl, .pl and the other country sites. No Vinted account, no browser.
 
-> I built this actor; it's a paid tool on Apify ($0.15 per 1,000 listings, no start fee).
+> I built this actor; it's a paid tool on Apify ($0.50 per 1,000 listings, no start fee).
 
 ## What's in this repo
 
